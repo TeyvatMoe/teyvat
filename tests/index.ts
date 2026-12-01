@@ -1,6 +1,6 @@
 import { basename, join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
-import arkenv from 'arkenv';
+import {arkenv} from '@arkenv/core';
 import { BunDB } from 'bun.db';
 import { Elysia } from 'elysia';
 import {
